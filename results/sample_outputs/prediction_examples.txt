@@ -1,0 +1,22 @@
+=== BASE MODEL SAMPLE PREDICTIONS ===
+
+[1] True: neutral    | Pred: neutral    | ✓
+[2] True: positive   | Pred: neutral    | ✗
+[3] True: neutral    | Pred: neutral    | ✓
+[4] True: positive   | Pred: positive   | ✓
+[5] True: neutral    | Pred: neutral    | ✓
+[6] True: positive   | Pred: neutral    | ✗
+[7] True: neutral    | Pred: neutral    | ✓
+[8] True: negative   | Pred: neutral    | ✗
+[9] True: neutral    | Pred: neutral    | ✓
+[10] True: neutral    | Pred: neutral    | ✓
+[11] True: neutral    | Pred: neutral    | ✓
+[12] True: neutral    | Pred: neutral    | ✓
+[13] True: neutral    | Pred: negative   | ✗
+[14] True: neutral    | Pred: positive   | ✗
+[15] True: neutral    | Pred: positive   | ✗
+[16] True: neutral    | Pred: neutral    | ✓
+[17] True: neutral    | Pred: neutral    | ✓
+[18] True: neutral    | Pred: positive   | ✗
+[19] True: positive   | Pred: neutral    | ✗
+[20] True: neutral    | Pred: positive   | ✗

@@ -1,0 +1,5 @@
+Epoch 001 | Loss: 6.6120 | Elapsed: 46.9s
+Epoch 002 | Loss: 4.1510 | Elapsed: 85.3s
+Epoch 003 | Loss: 2.4084 | Elapsed: 125.2s
+Epoch 004 | Loss: 1.4201 | Elapsed: 163.3s
+Epoch 005 | Loss: 0.8534 | Elapsed: 202.3s

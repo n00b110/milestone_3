@@ -1,0 +1,10 @@
+Epoch 01 | Loss: 0.9560 | TrainAcc: 0.5657 | ValAcc: 0.3881 | Elapsed: 18.7s
+Epoch 02 | Loss: 0.7089 | TrainAcc: 0.7060 | ValAcc: 0.4349 | Elapsed: 41.6s
+Epoch 03 | Loss: 0.5181 | TrainAcc: 0.7877 | ValAcc: 0.4600 | Elapsed: 62.9s
+Epoch 04 | Loss: 0.3517 | TrainAcc: 0.8574 | ValAcc: 0.4623 | Elapsed: 84.6s
+Epoch 05 | Loss: 0.2496 | TrainAcc: 0.8897 | ValAcc: 0.4612 | Elapsed: 105.8s
+Epoch 06 | Loss: 0.2002 | TrainAcc: 0.8978 | ValAcc: 0.4612 | Elapsed: 125.7s
+Epoch 07 | Loss: 0.1715 | TrainAcc: 0.9110 | ValAcc: 0.4783 | Elapsed: 144.6s
+Epoch 08 | Loss: 0.1553 | TrainAcc: 0.9151 | ValAcc: 0.4909 | Elapsed: 163.0s
+Epoch 09 | Loss: 0.1465 | TrainAcc: 0.9159 | ValAcc: 0.4966 | Elapsed: 181.7s
+Epoch 10 | Loss: 0.1417 | TrainAcc: 0.9205 | ValAcc: 0.5000 | Elapsed: 200.0s

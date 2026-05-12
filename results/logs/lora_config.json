@@ -1,0 +1,17 @@
+{
+  "r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "transformer.linear1",
+    "transformer.linear2",
+    "classifier"
+  ],
+  "total_params": 1442459,
+  "trainable_params": 1045528,
+  "trainable_pct": 72.48,
+  "epochs": 10,
+  "lr": 0.0005,
+  "batch_size": 32,
+  "best_val_acc": 0.5
+}

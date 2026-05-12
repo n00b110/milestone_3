@@ -1,0 +1,14 @@
+{
+  "vocab_size": 8000,
+  "d_model": 128,
+  "nhead": 2,
+  "num_layers": 2,
+  "dim_feedforward": 512,
+  "max_len": 128,
+  "total_params": 2452544,
+  "trainable_params": 2452544,
+  "epochs": 5,
+  "lr": 0.001,
+  "batch_size": 32,
+  "seed": 42
+}
